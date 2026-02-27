@@ -35,9 +35,18 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+1. grep
+Function:
+The grep command is used to search for specific text patterns inside files. It helps users find matching words or expressions quickly.
+Why it is essential for new engineers:
+Engineers often work with large source code files and system logs. Using grep allows them to quickly locate errors, debug problems, and analyze information efficiently. It saves time and improves productivity when working in a Linux environment.
+2. chmod
+Function:
+The chmod command is used to change file permissions in Linux. It controls who can read, write, or execute a file.
+Why it is essential for new engineers:
+Understanding file permissions is very important for system security and proper program execution. New engineers must know how to protect sensitive files and prevent unauthorized access. Learning chmod helps build good security habits early.
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+After one and a half years in the ISNE program, my advice to prospective students is to focus on building strong fundamentals in mathematics, programming, and problem-solving skills. Do not just memorize concepts for exams, but try to truly understand how and why things work. Practice coding regularly and review lessons consistently to strengthen your understanding. Time management is also very important because some courses can be challenging and require significant effort. Lastly, do not be afraid to ask questions and collaborate with your classmates, since teamwork and communication skills are essential for becoming a successful engineer in the future.
